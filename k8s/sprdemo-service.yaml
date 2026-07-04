@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sprdemo-service
+spec:
+  selector:
+    app: sprdemo
+  ports:
+    - port: 8086
+      targetPort: 8082
+  type: NodePort

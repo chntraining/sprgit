@@ -1,0 +1,15 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+
+.classpath
+.mvn/
+.settings/
+bin/
+.gitattributes
+.project
+mvnw
+mvnw.cmd

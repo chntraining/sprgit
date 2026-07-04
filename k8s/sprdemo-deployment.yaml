@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sprdemo-deployment
+  labels:
+    app: sprdemo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sprdemo
+  template:
+    metadata:
+      labels:
+        app: sprdemo
+    spec:
+      containers:
+      - name: sprdemo-container
+        image: deepikkaa20/sprdemo:latest
+        ports:
+        - containerPort: 8082
